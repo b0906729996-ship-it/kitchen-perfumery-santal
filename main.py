@@ -13,6 +13,8 @@ Patch test: 1 drop diluted blend on inner elbow, wait 24 h; stop if redness or i
 
 
 def main() -> None:
+    if not 1 <= len(ENTRY) <= 1000:
+        raise ValueError("entry must be 1 to 1000 characters")
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
